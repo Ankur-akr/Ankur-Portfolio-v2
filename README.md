@@ -11,7 +11,7 @@ A responsive, accessible developer portfolio built with vanilla HTML, CSS and Ja
 - Featured projects with actual application screenshots
 - Categorized skills, experience timeline and achievements
 - Resume links and a Formspree contact form with inline feedback
-- Local optimized WebP assets, SVG favicon, social metadata, structured data, sitemap and robots.txt
+- Local optimized WebP assets, AKR PNG favicon, social metadata, structured data, sitemap and robots.txt
 
 ## Run locally
 
@@ -37,3 +37,5 @@ Open http://localhost:8000. Deploy as a static site on Vercel with no build comm
 - [LeetCode](https://leetcode.com/u/Ankur-akr7/)
 
 Portfolio content and personal assets belong to Ankur Kumar Rai.
+
+Social logos from [Simple Icons v9.21.0](https://github.com/simple-icons/simple-icons/tree/9.21.0). Brand marks belong to their respective owners.

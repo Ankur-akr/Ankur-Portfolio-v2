@@ -81,3 +81,20 @@
   .hero { min-height: auto; }
   .avatar { display: none; }
 }
+
+.brand img { border-radius: 50%; object-fit: contain; box-shadow: 0 0 0 1px var(--line); }
+.socials { gap: 10px; }
+.socials a {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: var(--text);
+  border-radius: 50%;
+  transition: color .18s, background .18s;
+}
+.socials a:is(:hover,:focus-visible) { background: var(--surface-2); }
+.socials .linkedin { color: #55acff; }
+.socials .leetcode { color: #ffb647; }
+[data-theme=light] .socials .linkedin { color: #0a66c2; }
+[data-theme=light] .socials .leetcode { color: #974d00; }
