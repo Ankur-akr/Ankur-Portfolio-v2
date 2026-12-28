@@ -1,88 +1,41 @@
-# 🌐 Ankur Kumar Rai | Developer Portfolio
+# Ankur Kumar Rai · Portfolio
 
-**A modern, responsive, and interactive developer portfolio showcasing my projects, technical skills, achievements, and experience as a Computer Science and Engineering undergraduate.**
+A responsive, accessible developer portfolio built with vanilla HTML, CSS and JavaScript. No package installation or build step is required.
 
-🔗 **Live Website:** [www.ankurrai.in](https://www.ankurrai.in/)
+**Live:** https://www.ankurrai.in/
 
----
+## Features
 
-## 🚀 Overview
+- Consistent dark/light themes, stored locally
+- Responsive navigation, keyboard focus indicators and reduced-motion support
+- Featured projects with actual application screenshots
+- Categorized skills, experience timeline and achievements
+- Resume links and a Formspree contact form with inline feedback
+- Local optimized WebP assets, AKR PNG favicon, social metadata, structured data, sitemap and robots.txt
 
-Welcome to my personal portfolio! This website serves as a central place to explore my development journey, technical expertise, and the projects I've built.
+## Run locally
 
-Designed with a focus on **modern UI/UX, smooth animations, responsiveness, and accessibility**, the portfolio reflects my passion for building interactive web experiences and solving real-world problems through technology.
+```bash
+python -m http.server 8000
+```
 
-## ✨ Features
+Open http://localhost:8000. Deploy as a static site on Vercel with no build command or output directory changes.
 
-- 🎨 **Modern UI/UX** — Clean, professional, and recruiter-friendly design.
-- 🌙 **Dark Mode** — Switch between light and dark themes.
-- 🎬 **Interactive Hero Section** — Engaging animations and a dynamic typing effect.
-- ✨ **Particle Background** — Canvas-based visual effects for an immersive experience.
-- ⚡ **Smooth Animations** — Interactive transitions, scrolling effects, and hover animations.
-- 📱 **Fully Responsive** — Optimized for desktops, tablets, and mobile devices.
-- 🧩 **Project Showcase** — Highlights personal projects, technologies, and key features.
-- 💻 **Technical Skills** — Organized overview of my programming languages, frameworks, and tools.
-- 🏆 **Achievements & Experience** — Showcases milestones, accomplishments, and professional experience.
-- 📬 **Contact & Social Links** — Easy access to my professional profiles and contact information.
+## Structure
 
-## 🛠️ Tech Stack
+- `index.html`: semantic content and metadata
+- `css/style.css`: design tokens, responsive layouts and accessibility
+- `js/theme.js`: early theme preference
+- `js/main.js`: navigation, theme switching, form feedback and footer year
+- `assets/`: optimized images and brand mark
+- Existing resume PDFs and original images are retained for compatibility; the page links to the SDE resume.
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Website structure and semantic markup |
-| CSS3 | Styling, layouts, transitions, and animations |
-| Tailwind CSS | Utility-first styling |
-| JavaScript (Vanilla JS) | Interactivity, theme switching, and animations |
-| Font Awesome | Icons and visual elements |
-| Google Fonts | Typography |
+## Contact
 
-## 📂 Website Sections
+- [LinkedIn](https://www.linkedin.com/in/ankur-akr)
+- [GitHub](https://github.com/Ankur-akr)
+- [LeetCode](https://leetcode.com/u/Ankur-akr7/)
 
-| Section | Description |
-|---|---|
-| 🏠 Hero | Introduction, animated elements, and primary navigation |
-| 👨‍💻 About Me | Background, interests, and development journey |
-| 🧠 Skills | Programming languages, frameworks, and tools |
-| 🚀 Projects | Selected projects with descriptions and technologies |
-| 💼 Experience | Internship and professional experience |
-| 🏆 Achievements | Technical accomplishments and recognitions |
-| 📞 Contact | Contact information and professional links |
+Portfolio content and personal assets belong to Ankur Kumar Rai.
 
-## 💡 Featured Projects
-
-Explore some of my development projects through the portfolio:
-
-- **PrepTrack** — A productivity platform for tracking DSA progress across coding platforms.
-- **IndiaVotes** — An election awareness platform built to make electoral information more accessible.
-- **Bulk Email Sender** — A web application for personalized bulk email campaigns, scheduling, and reporting.
-
-Visit [ankurrai.in](https://www.ankurrai.in/) to explore the projects and discover more about their implementation.
-
-## 🎯 Design Goals
-
-- Deliver a strong first impression for recruiters and fellow developers.
-- Present technical skills and projects in a clear, structured format.
-- Combine engaging animations with practical usability.
-- Maintain a consistent experience across different screen sizes.
-- Create a central hub for my professional identity and development work.
-
-## 🌍 Live Demo
-
-**Explore the portfolio:** [https://www.ankurrai.in/](https://www.ankurrai.in/)
-
-## 📬 Connect With Me
-
-I'm always open to connecting with developers, discussing interesting projects, and exploring software development opportunities.
-
-- 📧 **Email:** [ankurrai5711@gmail.com](mailto:ankurrai5711@gmail.com)
-- 💼 **LinkedIn:** [Ankur Kumar Rai](https://linkedin.com/in/ankur-rai-193609202)
-- 💻 **GitHub:** [Ankur-akr](https://github.com/Ankur-akr)
-- 🌐 **Portfolio:** [ankurrai.in](https://www.ankurrai.in/)
-
-## ⭐ Show Your Support
-
-If you find this project interesting, consider giving the repository a ⭐ on GitHub. Your support is appreciated!
-
-## 📜 License
-
-This project is available under the **MIT License**. See the `LICENSE` file for details.
+Social logos from [Simple Icons v9.21.0](https://github.com/simple-icons/simple-icons/tree/9.21.0). Brand marks belong to their respective owners.
