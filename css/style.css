@@ -30,11 +30,11 @@
 }
 .hero-copy { width: 100%; min-width: 0; }
 .avatar {
-  width: clamp(64px, 11svh, 100px);
+  width: clamp(96px, 17svh, 156px);
   height: auto;
   aspect-ratio: 1;
   border-radius: 50%;
-  margin: 0 auto 12px;
+  margin: 0 auto 16px;
   outline: 1px solid var(--line);
   outline-offset: 3px;
 }
@@ -60,6 +60,7 @@
 @media (max-width: 600px) {
   :root { --nav-height: 64px; }
   .hero { gap: 22px; padding-block: 24px; }
+  .avatar { width: clamp(92px, 14svh, 120px); }
   .hero .metrics { grid-template-columns: repeat(2, 1fr); }
   .hero .metrics > div:nth-child(n+3) { border-top: 1px solid var(--line); }
   .hero .metrics > div:nth-child(3) { border-left: 0; }
@@ -71,7 +72,7 @@
 }
 @media (max-height: 740px) {
   .hero { padding-block: 16px; gap: 18px; }
-  .avatar { width: 60px; margin-bottom: 8px; }
+  .avatar { width: clamp(84px, 15svh, 110px); margin-bottom: 12px; }
   .hero .availability { margin-bottom: 6px; }
   .hero-role { margin-block: 5px; }
   .hero :is(.actions,.socials) { margin-top: 10px; }
