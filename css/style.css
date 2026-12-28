@@ -98,3 +98,42 @@
 .socials .leetcode { color: #ffb647; }
 [data-theme=light] .socials .linkedin { color: #0a66c2; }
 [data-theme=light] .socials .leetcode { color: #974d00; }
+
+/* Keep the rail inside the introduction, away from the project cards. */
+@media (min-width: 960px) and (min-height: 560px) {
+  .hero-copy { position: relative; }
+  .hero .quick-links {
+    position: absolute;
+    left: min(0px, max(calc(18px - (100vw - 100%) / 2), -96px));
+    top: 50%;
+    transform: translateY(-50%);
+    flex-flow: column nowrap;
+    gap: 3px;
+    padding: 5px;
+    margin: 0;
+    border-radius: 28px;
+    border: 1px solid var(--line);
+    background: var(--header);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 8px 28px #0001;
+  }
+  .quick-links a { position: relative; }
+  .quick-links a::after {
+    content: attr(aria-label);
+    position: absolute;
+    left: calc(100% + 12px);
+    padding: 5px 10px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 12px;
+    white-space: nowrap;
+    border-radius: 8px;
+    pointer-events: none;
+    visibility: hidden;
+  }
+  .quick-links a:is(:hover,:focus-visible)::after { visibility: visible; }
+}
+@media (max-width: 959px), (max-height: 559px) {
+  .hero .quick-links { gap: clamp(2px, 2vw, 10px); }
+}
